@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Event Management</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f6fb;
+}
+
+header {
+    background: #101d3a;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: orange;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+.hero {
+    height: 450px;
+    background: linear-gradient(#0008,#0008),
+    url("https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: orange;
+    color: black;
+    padding: 12px 22px;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.section {
+    padding: 45px 7%;
+    text-align: center;
+}
+
+h2 {
+    color: #101d3a;
+    margin-bottom: 20px;
+}
+
+.page-title {
+    background: linear-gradient(120deg,#101d3a,#315b9b);
+    color: white;
+    padding: 45px;
+    text-align: center;
+}
+
+.page-title h2 {
+    color: white;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px #0002;
+    text-align: left;
+}
+
+.card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 18px;
+}
+
+.card h3 {
+    color: #315b9b;
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin: 8px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 25px;
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+th {
+    background: #101d3a;
+    color: white;
+}
+
+.form-box {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin: 12px 0 7px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+footer {
+    background: #101d3a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav {
+        text-align: center;
+        line-height: 2;
+    }
+    .hero h1 {
+        font-size: 30px;
+    }
+    .section {
+        padding: 30px 4%;
+    }
+    th, td {
+        padding: 7px 3px;
+        font-size: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">CAMPUS FEST 2026</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#register">Register</a>
+        <a href="#gallery">Gallery</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+    <div>
+        <h1>Welcome to Campus Fest 2026</h1>
+        <p>Celebrate Talent, Technology and Creativity!</p>
+        <a href="#events" class="btn">Explore Events</a>
+        <a href="#register" class="btn">Register Now</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>About Our Fest</h2>
+    <p>
+        Campus Fest is a grand college festival where students
+        showcase their talents through technical, cultural and
+        sports competitions.
+    </p>
+</section>
+
+<!-- EVENTS -->
+
+<section id="events">
+    <div class="page-title">
+        <h2>Our Events</h2>
+        <p>Discover Your Passion and Participate!</p>
+    </div>
+
+    <div class="section">
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600">
+                <div class="card-content">
+                    <h3>Code Battle</h3>
+                    <p>Category: Technical</p>
+                    <p>Date: December 15</p>
+                    <p>Time: 10:00 AM</p>
+                    <p>Venue: Computer Lab</p>
+                    <p>Show your coding skills.</p>
+                    <a href="#register" class="btn">Register</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=600">
+                <div class="card-content">
+                    <h3>Dance Battle</h3>
+                    <p>Category: Cultural</p>
+                    <p>Date: December 16</p>
+                    <p>Time: 2:00 PM</p>
+                    <p>Venue: Main Stage</p>
+                    <p>Show your dance talent.</p>
+                    <a href="#register" class="btn">Register</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=600">
+                <div class="card-content">
+                    <h3>Athletics</h3>
+                    <p>Category: Sports</p>
+                    <p>Date: December 17</p>
+                    <p>Time: 9:00 AM</p>
+                    <p>Venue: College Ground</p>
+                    <p>Participate in sports.</p>
+                    <a href="#register" class="btn">Register</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- SCHEDULE -->
+
+<section id="schedule">
+    <div class="page-title">
+        <h2>Event Schedule</h2>
+        <p>Check the event timings and venues.</p>
+    </div>
+
+    <div class="section">
+        <table>
+            <tr>
+                <th>Date</th>
+                <th>Event</th>
+                <th>Time</th>
+                <th>Venue</th>
+            </tr>
+            <tr>
+                <td>Dec 15</td>
+                <td>Code Battle</td>
+                <td>10 AM</td>
+                <td>Computer Lab</td>
+            </tr>
+            <tr>
+                <td>Dec 16</td>
+                <td>Dance Battle</td>
+                <td>2 PM</td>
+                <td>Main Stage</td>
+            </tr>
+            <tr>
+                <td>Dec 17</td>
+                <td>Athletics</td>
+                <td>9 AM</td>
+                <td>Ground</td>
+            </tr>
+        </table>
+    </div>
+</section>
+
+<!-- REGISTRATION -->
+
+<section id="register">
+    <div class="page-title">
+        <h2>Student Registration</h2>
+        <p>Register and participate in our events!</p>
+    </div>
+
+    <div class="section">
+        <div class="form-box">
+            <h2>Register Now</h2>
+
+            <form onsubmit="alert('Registration submitted successfully!'); return false;">
+
+                <label>Student Name</label>
+                <input type="text" placeholder="Enter your name" required>
+
+                <label>Roll Number</label>
+                <input type="text" placeholder="Enter roll number" required>
+
+                <label>Email</label>
+                <input type="email" placeholder="Enter email" required>
+
+                <label>Phone Number</label>
+                <input type="tel" pattern="[0-9]{10}" placeholder="10 digit number" required>
+
+                <label>Department</label>
+                <select required>
+                    <option value="">Select Department</option>
+                    <option>CSE</option>
+                    <option>ECE</option>
+                    <option>EEE</option>
+                    <option>Mechanical</option>
+                </select>
+
+                <label>Select Event</label>
+                <select required>
+                    <option value="">Select Event</option>
+                    <option>Code Battle</option>
+                    <option>Dance Battle</option>
+                    <option>Athletics</option>
+                </select>
+
+                <button class="btn" type="submit">Submit Registration</button>
+
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+    <div class="page-title">
+        <h2>Event Gallery</h2>
+        <p>Memories and Celebrations!</p>
+    </div>
+
+    <div class="section">
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=600">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=600">
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <h3>CAMPUS FEST 2026</h3>
+    <p>College Event Management Website</p>
+    <p>Let's Celebrate Together!</p>
+    <p>All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
